@@ -76,6 +76,7 @@
 
 - [29ki/29k](https://github.com/29ki/29k) - free, non-profit, open-source and co-created mental health app 29k
 - [mauleenn/HarmonyMood](https://github.com/mauleenn/HarmonyMood) - mood tracking iOS app to improve their mental health
+- [keptproof](https://github.com/amirttl-star/Keptproofmh) - open-source public-alpha toolkit for evaluating mental health AI conversation safety and referral-consent evidence using synthetic examples; not clinically validated.
 
 ## Related
 
