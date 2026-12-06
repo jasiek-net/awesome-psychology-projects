@@ -47,6 +47,7 @@
 - [16Personalities](https://www.16personalities.com/) - free personality test based on [NERIS](https://www.16personalities.com/articles/our-theory) theory
 - [TravisDoesStuff/Rorschach](https://github.com/TravisDoesStuff/Rorschach) - MERN-stack application giving a Rorschach test to users
 - [iworeushankaonce/rimanalytics](https://github.com/iworeushankaonce/rimanalytics) - application for calculation and analysis of the Rorschach Inkblot Method
+- [Strongest Virtue Quiz](https://strongestvirtuequiz.org/) - free 35-question self-reflection assessment measuring the 7 classic virtues (Charity, Diligence, Patience, Kindness, Humility, Temperance, Chastity) with an instant radar chart and private in-browser scoring
 
 ### Tools for tests and experiments
 
