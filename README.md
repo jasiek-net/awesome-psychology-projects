@@ -44,6 +44,7 @@
   - [JordanWalsh35/Predicting-Drug-Use-with-the-Big-Five-Personality-Traits](https://github.com/JordanWalsh35/Predicting-Drug-Use-with-the-Big-Five-Personality-Traits) - predict propensity to take drugs
   - [RomanPylypchuk/OceanCar](https://github.com/RomanPylypchuk/OceanCar) - program that makes your car brand suggestions, according to your OCEAN score
   - [automoto/big-five-data](https://github.com/automoto/big-five-data) - Big five personality trait scores for 307,313 people from different countries
+- [kverona-ai/factors16-scoring-spec](https://github.com/kverona-ai/factors16-scoring-spec) - MIT open-source 163-item public-domain IPIP-16PF scoring specification, zero-dependency TypeScript/Python SDK (Zenodo DOI `10.5281/zenodo.25292760`), and browser-local Observed SEM vs. Kelley true-score converter ([factors16.com](https://factors16.com/psychometric-score-converter))
 - [16Personalities](https://www.16personalities.com/) - free personality test based on [NERIS](https://www.16personalities.com/articles/our-theory) theory
 - [TravisDoesStuff/Rorschach](https://github.com/TravisDoesStuff/Rorschach) - MERN-stack application giving a Rorschach test to users
 - [iworeushankaonce/rimanalytics](https://github.com/iworeushankaonce/rimanalytics) - application for calculation and analysis of the Rorschach Inkblot Method
